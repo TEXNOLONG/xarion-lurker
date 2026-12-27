@@ -1,3 +1,9 @@
+# XARION / lurker
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 Lurker [![gosec](https://github.com/m-mizutani/lurker/actions/workflows/gosec.yml/badge.svg)](https://github.com/m-mizutani/lurker/actions/workflows/gosec.yml) [![test](https://github.com/m-mizutani/lurker/actions/workflows/test.yml/badge.svg)](https://github.com/m-mizutani/lurker/actions/workflows/test.yml) [![pkg-scan](https://github.com/m-mizutani/lurker/actions/workflows/trivy.yml/badge.svg)](https://github.com/m-mizutani/lurker/actions/workflows/trivy.yml)
 ===============
 
